@@ -10,7 +10,7 @@ import MusicPlayer from "./components/MusicPlayer/MusicPlayer";
 import LoadingScreen from "./components/LoadingScreen/LoadingScreen";
 import ScrollBar from "./components/ScrollBar/ScrollBar";
 import Fireworks from "./components/Fireworks/Fireworks";
-import VoiceMessage from "./components/VoiceMessage/VoiceMessage";
+// import VoiceMessage from "./components/VoiceMessage/VoiceMessage";
 import FloatingLetters from "./components/FloatingLetters/FloatingLetters";
 
 function App() {
@@ -27,7 +27,7 @@ function App() {
       <Celebration />
       <FloatingLetters/>
       <Fireworks />
-      <VoiceMessage />
+      {/* <VoiceMessage /> */}
       <Footer />
     </>
   );
