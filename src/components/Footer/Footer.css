@@ -1,0 +1,54 @@
+.footer {
+  padding: 100px 10%;
+  background: linear-gradient(135deg, #5b2c83, #0f0f0f);
+  text-align: center;
+  color: white;
+  position: relative;
+}
+
+.footer h2 {
+  font-size: 3rem;
+  color: #d4af37;
+  margin-bottom: 20px;
+}
+
+.footer p {
+  font-size: 1.2rem;
+  line-height: 2;
+  margin-bottom: 10px;
+}
+
+.footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, rgba(212,175,55,0.1), transparent);
+  pointer-events: none;
+}
+.footer {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: radial-gradient(circle, #5b2c83, #0f0f0f);
+  text-align: center;
+  color: white;
+}
+
+.footer h2 {
+  font-size: 3.5rem;
+  color: #d4af37;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 10px #d4af37;
+  }
+  to {
+    text-shadow: 0 0 25px #d4af37;
+  }
+}

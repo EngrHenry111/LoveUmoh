@@ -1,0 +1,26 @@
+.appreciation{
+  padding:120px 10%;
+  background:linear-gradient(
+    135deg,
+    #5B2C83,
+    #111
+  );
+  text-align:center;
+}
+
+.appreciation-content{
+  max-width:800px;
+  margin:auto;
+}
+
+.appreciation h2{
+  font-size:3rem;
+  color:#D4AF37;
+  margin-bottom:30px;
+}
+
+.appreciation p{
+  font-size:1.2rem;
+  line-height:2;
+  margin-bottom:10px;
+}
